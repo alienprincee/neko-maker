@@ -2,14 +2,14 @@
 
 import { PERSONALITIES } from './cat-traits.js';
 
-export function renderProfileForm(catSvg) {
+export function renderProfileForm() {
   const personalityTags = PERSONALITIES.map(p =>
     `<button type="button" class="personality-tag" data-personality="${p}">${p}</button>`
   ).join('');
 
   return `
     <div class="profile-card">
-      <div class="profile-cat-display cat-float cat-glow">${catSvg}</div>
+      <div class="profile-cat-mount cat-float-wrapper"></div>
       <div class="nya-separator">~ nya ~</div>
       <div class="form-group">
         <label for="cat-name">Name your kitty!</label>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- 3 short whiskers per side -->
+  <!-- Left whiskers -->
+  <line x1="160" y1="192" x2="120" y2="185" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="158" y1="198" x2="118" y2="198" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="160" y1="204" x2="120" y2="212" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Right whiskers -->
+  <line x1="240" y1="192" x2="280" y2="185" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="242" y1="198" x2="282" y2="198" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="240" y1="204" x2="280" y2="212" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

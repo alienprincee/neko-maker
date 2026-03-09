@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- 3 medium whiskers per side with slight curve -->
+  <!-- Left whiskers -->
+  <path d="M 160,192 Q 130,184 100,180" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 158,198 Q 128,196 98,196" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 160,204 Q 130,210 100,218" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Right whiskers -->
+  <path d="M 240,192 Q 270,184 300,180" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 242,198 Q 272,196 302,196" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 240,204 Q 270,210 300,218" fill="none" stroke="#4a1942" stroke-opacity="0.37" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

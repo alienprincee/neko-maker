@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Tabby pattern: dark brown horizontal stripe marks on body -->
+  <path d="M 155,265 Q 175,260 200,262 Q 225,260 245,265" fill="none" stroke="#8B6914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 150,290 Q 175,285 200,287 Q 225,285 250,290" fill="none" stroke="#8B6914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 148,315 Q 175,310 200,312 Q 225,310 252,315" fill="none" stroke="#8B6914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 150,340 Q 175,335 200,337 Q 225,335 250,340" fill="none" stroke="#8B6914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 152,365 Q 175,360 200,362 Q 225,360 248,365" fill="none" stroke="#8B6914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 158,388 Q 178,383 200,385 Q 222,383 242,388" fill="none" stroke="#8B6914" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

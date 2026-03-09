@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Eye whites (scleras), eyelid lines, highlight dots -->
+  <!-- Left eye sclera -->
+  <ellipse cx="175" cy="165" rx="22" ry="25" fill="white"/>
+  <!-- Right eye sclera -->
+  <ellipse cx="225" cy="165" rx="22" ry="25" fill="white"/>
+  <!-- Left eyelid line -->
+  <path d="M 153,155 C 158,145 168,140 178,140 C 188,140 195,145 197,155"
+        fill="none" stroke="#3a2040" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Right eyelid line -->
+  <path d="M 203,155 C 208,145 218,140 228,140 C 238,140 245,145 247,155"
+        fill="none" stroke="#3a2040" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Left eye highlight dots -->
+  <circle cx="168" cy="157" r="4" fill="white"/>
+  <circle cx="180" cy="170" r="2.5" fill="white"/>
+  <!-- Right eye highlight dots -->
+  <circle cx="218" cy="157" r="4" fill="white"/>
+  <circle cx="230" cy="170" r="2.5" fill="white"/>
+</svg>

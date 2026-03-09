@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Two front paw shapes at bottom of body -->
+  <!-- Left paw -->
+  <ellipse cx="175" cy="405" rx="22" ry="14" fill="#808080"/>
+  <ellipse cx="175" cy="395" rx="18" ry="18" fill="#808080"/>
+  <!-- Right paw -->
+  <ellipse cx="225" cy="405" rx="22" ry="14" fill="#808080"/>
+  <ellipse cx="225" cy="395" rx="18" ry="18" fill="#808080"/>
+</svg>

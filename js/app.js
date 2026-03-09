@@ -1,7 +1,7 @@
 // Main app controller — wizard state, navigation, event wiring
 
 import { TRAITS, COAT_COLORS, EYE_COLORS, BEAN_COLORS } from './cat-traits.js';
-import { renderCat, renderPlaceholderCat } from './cat-renderer.js';
+import { renderCat, renderPlaceholderCat, preloadAssets, saveAsImage } from './cat-renderer.js';
 import { renderProfileForm, setupProfileListeners } from './cat-profile.js';
 import { createSparkles } from './animations.js';
 
@@ -25,7 +25,7 @@ const state = {
 // DOM refs
 let screens, wizardMain, wizardPreview, progressBar;
 
-export function init() {
+export async function init() {
   screens = {
     welcome: document.getElementById('welcome-screen'),
     wizard: document.getElementById('wizard-screen'),
@@ -36,8 +36,12 @@ export function init() {
   wizardPreview = document.getElementById('wizard-preview');
   progressBar = document.getElementById('progress-bar');
 
+  // Preload art assets
+  await preloadAssets();
+
   // Welcome screen cat
-  document.getElementById('welcome-cat').innerHTML = renderPlaceholderCat();
+  const welcomeCat = document.getElementById('welcome-cat');
+  welcomeCat.replaceChildren(renderPlaceholderCat());
 
   // Start button
   document.getElementById('start-btn').addEventListener('click', () => {
@@ -134,7 +138,6 @@ function renderOptionVisual(trait, key, val) {
       <circle cx="28" cy="11" r="4" fill="${b.color}"/>
     </svg>`;
   }
-  // Generic visual — just show label (handled by caller)
   return '';
 }
 
@@ -167,11 +170,11 @@ function updatePreview() {
   if (!previewTraits.beanColor) previewTraits.beanColor = 'pink';
   if (!previewTraits.whiskerLength) previewTraits.whiskerLength = 'medium';
 
-  wizardPreview.querySelector('.cat-preview-svg').innerHTML = renderCat(previewTraits);
+  const previewContainer = wizardPreview.querySelector('.cat-preview-svg');
+  previewContainer.replaceChildren(renderCat(previewTraits));
 }
 
 function handleWizardClick(e) {
-  // Option selection
   const tile = e.target.closest('.option-tile');
   if (tile) {
     const trait = tile.dataset.trait;
@@ -181,7 +184,6 @@ function handleWizardClick(e) {
     return;
   }
 
-  // Navigation
   const action = e.target.closest('[data-action]');
   if (!action) return;
 
@@ -193,7 +195,7 @@ function handleWizardClick(e) {
   }
   if (action.dataset.action === 'next') {
     const trait = TRAITS[state.step];
-    if (!state.traits[trait.key]) return; // Must select before proceeding
+    if (!state.traits[trait.key]) return;
 
     if (state.step < TRAITS.length - 1) {
       state.step++;
@@ -205,11 +207,16 @@ function handleWizardClick(e) {
 }
 
 function showProfileScreen() {
-  const catSvg = renderCat(state.traits);
   const profileContainer = screens.profile.querySelector('.profile-screen');
-  profileContainer.innerHTML = renderProfileForm(catSvg);
 
-  // Back button from profile
+  // Build profile form with a placeholder for the cat
+  profileContainer.innerHTML = renderProfileForm();
+
+  // Insert cat DOM element into the placeholder
+  const catMount = profileContainer.querySelector('.profile-cat-mount');
+  catMount.replaceChildren(renderCat(state.traits));
+
+  // Back button
   profileContainer.addEventListener('click', (e) => {
     if (e.target.closest('[data-action="back-to-wizard"]')) {
       showScreen('wizard');
@@ -226,7 +233,6 @@ function showProfileScreen() {
 }
 
 function showResultScreen() {
-  const catSvg = renderCat(state.traits);
   const container = screens.result.querySelector('.result-screen');
 
   const coatColorData = COAT_COLORS[state.traits.coatColor];
@@ -240,7 +246,7 @@ function showResultScreen() {
   container.innerHTML = `
     <div class="result-card">
       <div class="sparkles"></div>
-      <div class="result-cat-display cat-glow">${catSvg}</div>
+      <div class="result-cat-mount"></div>
       <h2 class="result-name">${escapeHtml(state.profile.name)}</h2>
       <div class="nya-separator">~ nya ~</div>
       <div class="result-stats">
@@ -259,6 +265,12 @@ function showResultScreen() {
     </div>
   `;
 
+  // Insert cat DOM element
+  const catMount = container.querySelector('.result-cat-mount');
+  const catElement = renderCat(state.traits);
+  catElement.classList.add('cat-glow');
+  catMount.replaceChildren(catElement);
+
   // Sparkles
   createSparkles(container.querySelector('.result-card'));
 
@@ -269,43 +281,12 @@ function showResultScreen() {
       showScreen('welcome');
     }
     if (e.target.closest('[data-action="save-image"]')) {
-      saveAsImage(catSvg, state.profile.name);
+      const catEl = container.querySelector('.cat-layers');
+      saveAsImage(catEl, state.profile.name);
     }
   });
 
   showScreen('result');
-}
-
-function saveAsImage(svgString, name) {
-  const svgBlob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
-  const url = URL.createObjectURL(svgBlob);
-  const img = new Image();
-  img.onload = () => {
-    const canvas = document.createElement('canvas');
-    canvas.width = 800;
-    canvas.height = 1000;
-    const ctx = canvas.getContext('2d');
-    // Pastel background
-    ctx.fillStyle = '#f5eeff';
-    ctx.fillRect(0, 0, 800, 1000);
-    ctx.drawImage(img, 0, 0, 800, 1000);
-
-    // Add name text
-    ctx.font = '600 32px Quicksand, sans-serif';
-    ctx.fillStyle = '#4a1942';
-    ctx.textAlign = 'center';
-    ctx.fillText(name, 400, 970);
-
-    canvas.toBlob((blob) => {
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = `${name.toLowerCase().replace(/\s+/g, '-') || 'my-cat'}.png`;
-      a.click();
-      URL.revokeObjectURL(a.href);
-    }, 'image/png');
-    URL.revokeObjectURL(url);
-  };
-  img.src = url;
 }
 
 function resetState() {

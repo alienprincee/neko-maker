@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Calico pattern: orange patch on one side of head -->
+  <path d="
+    M 220,135
+    C 230,130 248,135 255,150
+    C 260,162 258,178 250,185
+    C 242,190 230,188 222,178
+    C 215,168 212,145 220,135
+    Z
+  " fill="#f4a460"/>
+</svg>

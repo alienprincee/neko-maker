@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Cat body, medium fur, sitting pose with wispy edges -->
+  <path d="
+    M 170,220
+    C 165,230 148,258 142,288
+    C 135,328 132,358 137,385
+    C 140,402 148,412 163,417
+    L 237,417
+    C 252,412 260,402 263,385
+    C 268,358 265,328 258,288
+    C 252,258 235,230 230,220
+    C 215,225 185,225 170,220
+    Z
+  " fill="#808080"/>
+  <!-- Fuzzy edge bumps left -->
+  <circle cx="140" cy="300" r="6" fill="#808080"/>
+  <circle cx="137" cy="330" r="5" fill="#808080"/>
+  <circle cx="136" cy="360" r="6" fill="#808080"/>
+  <circle cx="142" cy="280" r="5" fill="#808080"/>
+  <!-- Fuzzy edge bumps right -->
+  <circle cx="260" cy="300" r="6" fill="#808080"/>
+  <circle cx="263" cy="330" r="5" fill="#808080"/>
+  <circle cx="264" cy="360" r="6" fill="#808080"/>
+  <circle cx="258" cy="280" r="5" fill="#808080"/>
+  <!-- Belly -->
+  <ellipse cx="200" cy="370" rx="57" ry="32" fill="#808080"/>
+  <!-- Slight chest fur -->
+  <ellipse cx="200" cy="240" rx="25" ry="12" fill="#808080"/>
+</svg>

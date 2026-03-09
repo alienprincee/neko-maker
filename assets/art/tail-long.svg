@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Fluffy tail, long fur, extends from right side of body -->
+  <path d="
+    M 255,375
+    C 272,362 295,338 312,310
+    C 322,290 326,272 318,258
+    C 312,248 303,246 294,252
+    C 285,260 282,278 278,300
+    C 272,328 260,350 245,365
+    Z
+  " fill="#808080"/>
+  <!-- Fluffy wisps along tail -->
+  <circle cx="310" cy="275" r="10" fill="#808080"/>
+  <circle cx="315" cy="260" r="9" fill="#808080"/>
+  <circle cx="305" cy="290" r="8" fill="#808080"/>
+  <circle cx="295" cy="310" r="8" fill="#808080"/>
+  <circle cx="283" cy="330" r="7" fill="#808080"/>
+  <circle cx="270" cy="348" r="7" fill="#808080"/>
+  <!-- Fluffy tip -->
+  <circle cx="316" cy="255" r="12" fill="#808080"/>
+  <circle cx="310" cy="248" r="10" fill="#808080"/>
+  <circle cx="320" cy="262" r="8" fill="#808080"/>
+  <circle cx="308" cy="256" r="7" fill="#808080"/>
+</svg>

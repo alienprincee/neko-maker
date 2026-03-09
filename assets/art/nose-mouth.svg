@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Nose, mouth, and blush marks -->
+  <!-- Pink nose - small inverted triangle -->
+  <path d="M 200,192 L 195,198 Q 200,202 205,198 Z" fill="#ffb0c4"/>
+  <!-- Anime "w" mouth -->
+  <path d="M 188,205 Q 194,212 200,205 Q 206,212 212,205"
+        fill="none" stroke="#6b4560" stroke-width="2" stroke-linecap="round"/>
+  <!-- Blush marks left -->
+  <ellipse cx="155" cy="190" rx="12" ry="6" fill="#ff6b9d" opacity="0.25"/>
+  <!-- Blush marks right -->
+  <ellipse cx="245" cy="190" rx="12" ry="6" fill="#ff6b9d" opacity="0.25"/>
+</svg>

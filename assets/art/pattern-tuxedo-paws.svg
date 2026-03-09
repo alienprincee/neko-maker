@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Tuxedo pattern: white paw tips -->
+  <!-- Left paw tip -->
+  <ellipse cx="175" cy="410" rx="18" ry="8" fill="#faf5ef"/>
+  <!-- Right paw tip -->
+  <ellipse cx="225" cy="410" rx="18" ry="8" fill="#faf5ef"/>
+</svg>

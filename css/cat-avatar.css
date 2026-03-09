@@ -1,27 +1,70 @@
-/* Cat Avatar Specific Styles */
+/* Cat Avatar — PNG Layer Compositing System */
 
-.cat-svg {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.cat-avatar-container {
+/* Layer container: all art layers stack inside this */
+.cat-layers {
   position: relative;
-  display: inline-block;
+  width: 200px;
+  height: 250px;
+  transform-origin: center bottom;
+  margin: 0 auto;
 }
 
-/* Idle floating for displayed cats */
-.cat-float {
+/* Each image layer fills the container, stacked via z-index */
+.cat-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Size transforms — art is drawn at "medium" size */
+.cat-layers[data-size="small"]  { transform: scale(0.83); }
+.cat-layers[data-size="medium"] { transform: scale(1.0); }
+.cat-layers[data-size="large"]  { transform: scale(1.12); }
+.cat-layers[data-size="chonk"]  { transform: scaleX(1.35) scaleY(1.0); }
+
+/* Float animation wrapper — prevents transform conflict with size scaling */
+.cat-float-wrapper {
   animation: float 3s ease-in-out infinite;
+  display: flex;
+  justify-content: center;
 }
 
-/* Subtle tilt on the cat for personality */
-.cat-svg g {
-  transform-origin: center center;
-}
-
-/* Glow effect behind cat on result screen */
+/* Glow effect behind cat */
 .cat-glow {
   filter: drop-shadow(0 0 20px rgba(255, 107, 157, 0.2));
+}
+
+/* Welcome screen cat sizing */
+.preview-cat .cat-layers {
+  width: 220px;
+  height: 275px;
+}
+
+/* Wizard preview sizing */
+.cat-preview-svg .cat-layers {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+}
+
+/* Profile screen cat */
+.profile-cat-mount .cat-layers {
+  width: 200px;
+  height: 250px;
+}
+
+/* Result screen cat */
+.result-cat-mount {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.result-cat-mount .cat-layers {
+  width: 240px;
+  height: 300px;
+  animation: revealBounce 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
 }

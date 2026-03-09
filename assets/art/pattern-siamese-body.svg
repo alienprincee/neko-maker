@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Siamese pattern: dark brown shading at lower body/extremities -->
+  <path d="
+    M 145,360
+    C 140,375 138,395 145,410
+    C 150,418 160,420 170,418
+    L 230,418
+    C 240,420 250,418 255,410
+    C 262,395 260,375 255,360
+    C 240,365 200,368 160,365
+    C 152,364 148,362 145,360
+    Z
+  " fill="#6b4226" opacity="0.45"/>
+  <!-- Gradient fade up the body -->
+  <path d="
+    M 150,340
+    C 148,350 147,358 148,365
+    C 170,370 230,370 252,365
+    C 253,358 252,350 250,340
+    C 230,345 170,345 150,340
+    Z
+  " fill="#6b4226" opacity="0.2"/>
+</svg>

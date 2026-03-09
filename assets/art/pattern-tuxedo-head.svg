@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Tuxedo pattern: white chin/lower face patch -->
+  <path d="
+    M 180,195
+    C 178,205 180,215 185,222
+    C 190,228 195,230 200,230
+    C 205,230 210,228 215,222
+    C 220,215 222,205 220,195
+    C 212,200 188,200 180,195
+    Z
+  " fill="#faf5ef"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <!-- Curved tail, short fur, smooth, extends from right side of body -->
+  <path d="
+    M 255,370
+    C 270,360 290,340 305,315
+    C 315,298 318,280 312,270
+    C 308,264 302,262 296,265
+    C 290,270 288,280 285,298
+    C 280,320 265,345 248,358
+    Z
+  " fill="#808080" stroke="none"/>
+</svg>
