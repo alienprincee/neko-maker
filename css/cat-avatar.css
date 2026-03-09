@@ -1,0 +1,27 @@
+/* Cat Avatar Specific Styles */
+
+.cat-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cat-avatar-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Idle floating for displayed cats */
+.cat-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Subtle tilt on the cat for personality */
+.cat-svg g {
+  transform-origin: center center;
+}
+
+/* Glow effect behind cat on result screen */
+.cat-glow {
+  filter: drop-shadow(0 0 20px rgba(255, 107, 157, 0.2));
+}
